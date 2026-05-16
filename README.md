@@ -2,14 +2,11 @@
 
 ### AI Engineer · AI Automation Architect · LLM Solutions
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=githubpages&logoColor=white)](https://gbolask24.github.io/portfolio/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ishola-gbolagade/)
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/GbolagadeSEO)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gbolagade.ishola@outlook.com)
 
 ---
-
-I'm an **AI Engineer** based in London 🇬🇧, currently leading enterprise AI at a UK enterprise, where I design and ship production AI systems end-to-end — from LLM architecture and RAG pipelines through to deployment, monitoring, and governance.
 
 My focus: **turning LLMs into reliable production services.** That means structured output validation, retrieval-augmented generation, prompt evaluation, cost-aware inference, and observable AI workflows that behave predictably inside secure, governed environments.
 
